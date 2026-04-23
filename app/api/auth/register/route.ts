@@ -1,6 +1,6 @@
 export async function POST(request: Request) {
   const { email, password } = await request.json();
-  const API_KEY = process.env.NEXT_PUBLIC_FIREBASE_API_KEY || "AIzaSyCeAjUe-Fun3iaebNzAPlqMF0nJFXHv03M";
+  const API_KEY = process.env.NEXT_PUBLIC_FIREBASE_API_KEY || "ur api key";
 
   try {
     const response = await fetch(
